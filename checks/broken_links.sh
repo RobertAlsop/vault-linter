@@ -7,7 +7,7 @@
 
 set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-source "${SCRIPT_DIR}/lib/config.sh"
+source "${SCRIPT_DIR}/../lib/config.sh"
 
 load_config "$@" || exit 2
 init_report "Broken Links"
